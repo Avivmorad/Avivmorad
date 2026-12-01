@@ -2,7 +2,7 @@
 
 **Software Engineering | Applied AI & Automation | Computer Science Student**
 
-Ramat HaSharon, Israel · Open to student and junior software roles in Israel (on-site, hybrid, or remote; part-time or full-time)
+Israel · Open to student and junior software roles in Israel (on-site, hybrid, or remote; part-time or full-time)
 
 Computer Science student at Afeka — The Academic College of Engineering in Tel Aviv. I build full-stack applications, applied-AI workflows, and automation systems with TypeScript, React, Node.js, Python, PostgreSQL, and LLM APIs. I also have professional experience validating and migrating large employee-equity datasets with Python/Pandas and manual system QA.
 
@@ -12,17 +12,12 @@ Computer Science student at Afeka — The Academic College of Engineering in Tel
 
 | Project | What it does | Engineering focus |
 | --- | --- | --- |
-| [MailPriority(demo)](https://mail-priority.vercel.app/)  | Gmail triage that organizes threads into actionable views | Next.js, TypeScript, Gmail API, Supabase/PostgreSQL, structured LLM outputs, OAuth, Row Level Security |
-| [InterviewPilot AI](https://github.com/Avivmorad/InterviewPilot-AI) | Technical interview practice with structured feedback and learning reports | React, TypeScript, Express, Gemini/Groq fallback, Zod validation, evaluations |
-| [Banger or Bot](https://github.com/Avivmorad/Banger_or_Bot) | Real-time multiplayer music game for up to eight players | Next.js, TypeScript, Supabase Realtime, server-authoritative scoring, Vitest, Playwright |
+| [MailPriority demo](https://mail-priority.vercel.app/)  | Gmail triage that organizes threads into actionable views | Next.js, TypeScript, Gmail API, Supabase/PostgreSQL, structured LLM outputs, OAuth, Row Level Security |
+| [InterviewPilot AI](https://github.com/Avivmorad/InterviewPilot-AI) · [Demo](https://interviewpilot-ai-bice.vercel.app) | Technical interview practice with structured feedback and learning reports | React, TypeScript, Express, Gemini/Groq fallback, Zod validation, evaluations |
+| [Banger or Bot](https://github.com/Avivmorad/Banger_or_Bot) · [Demo](https://banger-or-bot.vercel.app) | Real-time multiplayer music game for up to eight players | Next.js, TypeScript, Supabase Realtime, server-authoritative scoring, Vitest, Playwright |
 | **Agent-Biz** | Six-agent Python workflow for digital-product research, creation, and Etsy operations | Python, GitHub Actions, GitHub Issues, role-based orchestration, human approval gates |
 
 MailPriority and Agent-Biz are private repositories. MailPriority is a demo; Gmail OAuth approval is still in progress.
-
-### Live demos
-- [MailPriority(demo)](https://mail-priority.vercel.app/) - Gmail triage that organizes threads into actionable views
-- [InterviewPilot AI](https://interviewpilot-ai-bice.vercel.app) — role-based interview practice with structured feedback.
-- [Banger or Bot](https://banger-or-bot.vercel.app) — host a room or join friends.
 
 ## Relevant experience
 
