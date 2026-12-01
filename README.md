@@ -12,12 +12,12 @@ Computer Science student at Afeka — The Academic College of Engineering in Tel
 
 | Project | What it does | Engineering focus |
 | --- | --- | --- |
-| [MailPriority demo](https://mail-priority.vercel.app/)  | Gmail triage that organizes threads into actionable views | Next.js, TypeScript, Gmail API, Supabase/PostgreSQL, structured LLM outputs, OAuth, Row Level Security |
+| [MailPriority demo](https://mail-priority.vercel.app/) | Gmail triage that organizes threads into actionable views | Next.js, TypeScript, Gmail API, Supabase/PostgreSQL, structured LLM outputs, OAuth, Row Level Security |
 | [InterviewPilot AI](https://github.com/Avivmorad/InterviewPilot-AI) · [Demo](https://interviewpilot-ai-bice.vercel.app) | Technical interview practice with structured feedback and learning reports | React, TypeScript, Express, Gemini/Groq fallback, Zod validation, evaluations |
 | [Banger or Bot](https://github.com/Avivmorad/Banger_or_Bot) · [Demo](https://banger-or-bot.vercel.app) | Real-time multiplayer music game for up to eight players | Next.js, TypeScript, Supabase Realtime, server-authoritative scoring, Vitest, Playwright |
 | **Agent-Biz** | Six-agent Python workflow for digital-product research, creation, and Etsy operations | Python, GitHub Actions, GitHub Issues, role-based orchestration, human approval gates |
 
-MailPriority and Agent-Biz are private repositories. MailPriority is a demo; Gmail OAuth approval is still in progress.
+MailPriority and Agent-Biz are private repositories. The MailPriority demo is live, but Connect Gmail works only for approved test users until Google finishes its restricted-scope review.
 
 ## Relevant experience
 
