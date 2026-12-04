@@ -1,41 +1,35 @@
 # Aviv Morad
 
-**Software Engineering | Applied AI & Automation | Computer Science Student**
+**AI Implementation & Automation | Full-Stack Projects**
 
-Israel · Open to student and junior software roles in Israel (on-site, hybrid, or remote; part-time or full-time)
+Ramat HaSharon, Israel · Open to full-time junior roles in central Israel
 
-Computer Science student at Afeka — The Academic College of Engineering in Tel Aviv. I build full-stack applications, applied-AI workflows, and automation systems with TypeScript, React, Node.js, Python, PostgreSQL, and LLM APIs. I also have professional experience validating and migrating large employee-equity datasets with Python/Pandas and manual system QA.
+I build tools that take manual steps out of everyday work. At ESOP, I used Python and Pandas to validate migration data and worked with developers to verify fixes. In my personal projects, I connect AI models to existing tools, build in checks for when things fail, and turn the output into something people can act on.
 
 [LinkedIn](https://www.linkedin.com/in/avivmorad/)
 
 ## Selected projects
 
-| Project | What it does | Engineering focus |
-| --- | --- | --- |
-| [MailPriority demo](https://mail-priority.vercel.app/)  | Gmail triage that organizes threads into actionable views | Next.js, TypeScript, Gmail API, Supabase/PostgreSQL, structured LLM outputs, OAuth, Row Level Security |
-| [InterviewPilot AI](https://github.com/Avivmorad/InterviewPilot-AI) · [Demo](https://interviewpilot-ai-bice.vercel.app) | Technical interview practice with structured feedback and learning reports | React, TypeScript, Express, Gemini/Groq fallback, Zod validation, evaluations |
-| [Banger or Bot](https://github.com/Avivmorad/Banger_or_Bot) · [Demo](https://banger-or-bot.vercel.app) | Real-time multiplayer music game for up to eight players | Next.js, TypeScript, Supabase Realtime, server-authoritative scoring, Vitest, Playwright |
-| **Agent-Biz** | Six-agent Python workflow for digital-product research, creation, and Etsy operations | Python, GitHub Actions, GitHub Issues, role-based orchestration, human approval gates |
+| Project | What I built |
+| --- | --- |
+| [MailPriority demo](https://mail-priority.vercel.app/) | A Gmail triage app that surfaces messages needing action. Built incremental Gmail sync that can resume after an interruption, with retry handling and duplicate-safe PostgreSQL writes. The source repository is private. |
+| [InterviewPilot AI repository](https://github.com/Avivmorad/InterviewPilot-AI) · [Demo](https://interviewpilot-ai-bice.vercel.app/) | An interview practice app with structured feedback. Integrated Gemini and Groq with automatic fallback, validated model responses with Zod, and added automated regression checks. |
+| [Banger or Bot repository](https://github.com/Avivmorad/Banger_or_Bot) · [Demo](https://banger-or-bot.vercel.app/) | A real-time multiplayer music game tested with up to eight players. Built synchronized rounds, scoring, and reconnection using Supabase Realtime and PostgreSQL. |
 
-MailPriority and Agent-Biz are private repositories. MailPriority is a demo; Gmail OAuth approval is still in progress.
+## Experience
 
-## Relevant experience
+**Project Coordinator: Data Migration, Automation & QA** · ESOP Management & Trust Services Ltd. / Phoenix Investments Group · Sep 2025–Jun 2026 (part-time)
 
-**Project Coordinator — Data Migration, Automation & QA** · ESOP Management & Trust Services Ltd. / Phoenix Investments Group · Sep 2025–Jun 2026 (part-time)
+- Migrated and validated 100,000+ employee and equity records across dozens of files and multiple migration rounds.
+- Used Python and Pandas to flag missing fields, duplicates, and business-rule violations.
+- Reproduced defects, documented them with screenshots and steps, and worked with developers to verify fixes and edge cases.
 
-- Built reusable Python/Pandas and Excel validation workflows for migrating more than 100,000 employee and equity records across dozens of files and migration rounds.
-- Automated checks for completeness, duplicates, formats, cross-file consistency, and business rules; reduced a large-scale manual validation effort from months to days.
-- Verified migrated records in the internal system and reported reproducible defects with reproduction steps.
+## Tools
 
-## Skills
-
-**Languages:** TypeScript, JavaScript, Python, SQL  
-**Web & APIs:** React, Next.js, Node.js, Express, REST APIs, Gmail API  
-**Data & platforms:** PostgreSQL, Supabase, Pandas, Excel  
-**Applied AI:** LLM API integration, structured outputs, Zod validation, provider fallback, LLM evaluation  
-**Testing & delivery:** Vitest, Playwright, GitHub Actions, Vercel, Render
+**AI & integrations:** LLM APIs, structured outputs, Zod, Gmail API, REST APIs  
+**Development & data:** TypeScript, JavaScript, Python, SQL, React, Next.js, Node.js, Express, PostgreSQL, Supabase, Pandas  
+**Testing & delivery:** Vitest, Playwright, GitHub Actions, Vercel
 
 ## Education
 
-**Afeka — The Academic College of Engineering in Tel Aviv**  
-B.Sc. in Computer Science · Nov 2024–Oct 2028 (expected)
+**Afeka College of Engineering** · B.Sc. in Computer Science, in progress (expected Oct 2028)
