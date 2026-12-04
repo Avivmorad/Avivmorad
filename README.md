@@ -18,10 +18,10 @@ I build tools that take manual steps out of everyday work. At ESOP, I used Pytho
 
 ## Experience
 
-**Project Coordinator: Data Migration, Automation & QA** · ESOP Management & Trust Services Ltd. / Phoenix Investments Group · Sep 2025–Jun 2026 (part-time)
+**Project Coordinator — Data Migration, Automation & QA** · ESOP Management & Trust Services Ltd. / Phoenix Investments Group · Sep 2025–Jun 2026 (part-time)
 
 - Migrated and validated 100,000+ employee and equity records across dozens of files and multiple migration rounds.
-- Used Python and Pandas to flag missing fields, duplicates, and business-rule violations.
+- Built Python and Pandas checks for missing fields, duplicates, and business-rule violations. The reusable workflow took days, compared with an estimate of months for manual validation.
 - Reproduced defects, documented them with screenshots and steps, and worked with developers to verify fixes and edge cases.
 
 ## Tools
